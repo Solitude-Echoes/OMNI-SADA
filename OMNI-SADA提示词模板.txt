@@ -652,7 +652,7 @@
     - zc2：补充所有漏洞的完整测试过程、payload、请求/响应包
     - zc3：更新确认漏洞列表（排除误报）、补充横向拓展发现、更新利用链。最终漏洞列表按高危→中危→低危排序，VULN-01从1开始重新连续编号
     - zc4：生成最终HTML漏洞报告（严格遵循第六节格式）
-    - zc5：补充所有漏洞的Python验证脚本
+    - zc5：补充所有漏洞的Python验证脚本，遵守复测脚本模板纪律（TOOL-FIX-001 实测晋升）：断言必须观测原始状态码，禁止自动跟随重定向（requests 一律 allow_redirects=False；urllib 自定义 HTTPRedirectHandler.redirect_request 返回 None）；urllib 的 SSL context 只能经 HTTPSHandler(context=...) 注入 build_opener，禁止传给 open()；网络层异常按状态码 0 记录并打印原因；零确认漏洞场景复测 R5 已验证的防护基线断言，PASS 表示防护仍有效而非漏洞判定
 26. zc4 HTML报告漏洞排序：高危→中危→低危，序号从VULN-01开始连续编号
 27. zc4 HTML报告每个漏洞卡片必须包含完整内容：
     - 漏洞序号（VULN-01至VULN-XX）

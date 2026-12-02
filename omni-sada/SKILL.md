@@ -650,6 +650,11 @@ description: "OMNI-SADA OMNI-Domain Security Attack-Defense Agent skill. Use whe
 2. 为每个确认漏洞编写Python验证脚本（requests库，只读验证）
 3. 编写批量验证脚本zc5_batch_verify.py
 4. 输出: zc5_vuln_*.py / zc5_batch_verify.py / requirements.txt / README.md
+5. 复测脚本模板纪律（TOOL-FIX-001 实测晋升）：
+   - 断言必须观测原始状态码，禁止自动跟随重定向：requests 一律 allow_redirects=False；urllib 自定义 HTTPRedirectHandler.redirect_request 返回 None
+   - urllib 的 SSL context 只能经 HTTPSHandler(context=...) 注入 build_opener，禁止传给 open()
+   - 网络层异常按状态码 0 记录并打印原因，不吞异常、不伪造通过
+   - 零确认漏洞场景复测对象为 R5 已验证的防护基线断言（如 HTTP 明文强跳 301、敏感路径阻断 403/404、软404基线不漂移），PASS 表示防护仍有效，不是漏洞判定
 
 ---
 

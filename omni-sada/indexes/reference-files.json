@@ -779,15 +779,15 @@
       "weight": 1.0
     },
     {
-      "bytes": 443119,
+      "bytes": 445439,
       "classification": "core",
       "file": "prompt-combined.md",
       "h1_count": 1,
       "heading_count": 36,
-      "lines": 4389,
+      "lines": 4400,
       "mode": "CORE",
       "quality_reason": "",
-      "sha256": "29c00241170ed58982c3638dc5318507ea3e0e44f1c8081f5bcd43be33f2dc04",
+      "sha256": "7000646e0390bcdcd66de09341e70167d55592371d3a0d9b9b1b454cfca935c1",
       "tags": [],
       "weight": 1.0
     },

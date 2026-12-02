@@ -502,6 +502,11 @@
 28. 输出文件（全部放在 zc5/ 中）：
     - zc5_vuln_01.py ~ zc5_vuln_N.py — 每个漏洞的独立验证脚本
     - zc5_batch_verify.py — 一键批量验证
+29. 复测脚本模板纪律（TOOL-FIX-001 实测晋升）：
+    - 断言必须观测原始状态码，禁止自动跟随重定向：requests 一律 allow_redirects=False；urllib 自定义 HTTPRedirectHandler.redirect_request 返回 None
+    - urllib 的 SSL context 只能经 HTTPSHandler(context=...) 注入 build_opener，禁止传给 open()
+    - 网络层异常按状态码 0 记录并打印原因，不吞异常、不伪造通过
+    - 零确认漏洞场景复测对象为 R5 已验证的防护基线断言（如 HTTP 明文强跳 301、敏感路径阻断 403/404、软404基线不漂移），PASS 表示防护仍有效，不是漏洞判定
 
 八、第一轮内查漏补缺复核清单（非五轮第二轮）
 

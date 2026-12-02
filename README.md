@@ -1,12 +1,12 @@
 # OMNI-SADA 全域安全攻防智能体
 
-> 项目：OMNI-Domain Security Attack-Defense Agent
-> 组织：瑾域安全实验室
-> 平台名称：OMNI-SADA 全域安全攻防智能体
-> 作者：Maurice
+> 项目：OMNI-Domain Security Attack-Defense Agent  
+> 组织：瑾域安全实验室  
+> 平台名称：OMNI-SADA 全域安全攻防智能体  
+> 作者：Maurice  
 > 当前版本：1.01
 
-OMNI-SADA 是兼容 Agent Skills 开放格式的**全域安全评估智能体**。它以完整 `SKILL.md` 作为跨客户端统一入口，以 `references/` 知识库（70 个文件）按需加载，通过"zc1–zc5 五阶段 × 五轮递进"在**合法授权范围内**完成安全分析、复核、报告和非破坏性复测脚本交付。
+OMNI-SADA 是一套面向授权安全测试的全域安全攻防智能体，采用“SKILL.md 主入口路由 + 四份外置完整版提示词 + 70 文件按需加载知识库 + 可选 Nday 情报数据包”的四层解耦架构——四份提示词分别覆盖 Web/API 渗透测试、微信小程序审计、SRC 漏洞赏金与九语言源码白盒审计四大正式入口，并将真实乙方安全服务循环（侦察→深测→复核→报告→复测）固化为 zc1-zc5 五阶段 × R1-R5 五轮递进（广度→深度→拓展→极限→定稿）× D0 及自动 D1-D3 候选驱动追测的可执行合同。其核心创新在于：①证据化反幻觉体系——四态发现纪律（CONFIRMED/SUPPORTED/PENDING/REJECTED）、`SRC_SCORE >= 7` 报告硬门与零状态交付契约相互咬合，“指纹→NVD/CISA KEV/EPSS 核验→无害验证”强制流水杜绝扫描器命中即报洞与虚构 CVE，无确认漏洞时如实交付补证路径，绝不静默丢弃；②工程化合规治理——EXACT_URL 等 7 种范围模式硬门禁止自动扩大，只读、最小影响、验证存在性即止的请求礼仪与生产口令测试门把攻防自主性约束在授权边界内，全部安全硬门不得移除或绕过；③自演进质量闭环——SL-0 任务内纠偏 → R5 复盘 → 跨任务晋升门的三级学习机制，配合 53 文件 SRC 交付契约、行为评测器与索引/镜像一致性校验链，让每一次实战修复都沉淀为可复用规范。兼容 Agent Skills 开放格式，可在 OpenCode、Claude Code、Codex、TRAE 等客户端直接安装使用。
 
 ## 核心能力
 
@@ -38,8 +38,7 @@ OMNI-SADA/
 ├── OMNI-SADA-CR-提示词模板.txt     ← 源码白盒完整版提示词
 ├── OMNI-SADA-SRC-提示词模板.txt    ← SRC/赏金完整版提示词
 └── omni-sada/                    ← Skill 本体（正式基准）
-    ├── SKILL.md                 ← 864 行：26 条行为准则 + zc1-zc5 + 五轮动作
-    ├── README.md                ← Skill 内附 README（安装/能力矩阵/验证）
+    ├── SKILL.md                 ← 869 行：26 条行为准则 + zc1-zc5 + 五轮动作
     ├── references/              ← 70 个知识文件
     ├── indexes/                 ← 9 个可重建导航/质量/审计索引
     └── scripts/                 ← 18 个查询、构建、审查、评测脚本
@@ -60,7 +59,7 @@ OMNI-SADA/
 | TRAE | 通过 Settings → Rule & Skills → Skills 导入目录 | 由 TRAE Skills 管理 |
 | 其他 Agent | 其 Agent Skills 目录 | 依客户端而定 |
 
-安装后新建会话或重启客户端即可。详细安装说明见 `omni-sada/README.md`。
+安装后新建会话或重启客户端即可。
 
 ## 快速开始
 
@@ -97,7 +96,7 @@ python -B scripts/build_reference_index.py --check
 python -B scripts/audit_reference_sections.py --check
 ```
 
-行为评测与交付契约命令见 `omni-sada/README.md` 的"验证"章节。任何 reference 修改后必须重建索引。
+行为评测与 53 文件 SRC 交付契约：`python -B scripts/run_behavior_eval.py delivery "zc-src-目标标识" --profile src`（加 `--behavior-eval` 开启行为评测模式）。任何 reference 修改后必须重建索引。
 
 ## 许可证与致谢
 

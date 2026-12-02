@@ -139,7 +139,6 @@ def main() -> int:
 
     root = Path(args.skill_dir).resolve()
     skill = root / "SKILL.md"
-    readme = root / "README.md"
     ref_dir = root / "references"
     catalog = ref_dir / "reference-catalog.md"
     indexes_dir = root / "indexes"
@@ -173,7 +172,6 @@ def main() -> int:
 
     for required in (
         skill,
-        readme,
         ref_dir,
         catalog,
         index_manifest,
@@ -237,7 +235,7 @@ def main() -> int:
     if orphaned:
         errors.append("ORPHAN REFERENCES: " + ", ".join(orphaned))
 
-    all_markdown = [skill, readme, *reference_files]
+    all_markdown = [skill, *reference_files]
     try:
         navigation = json.loads(read_utf8(index_navigation, errors))
         flat_navigation_files = set(navigation.get("flat_files", []))
@@ -395,7 +393,7 @@ def main() -> int:
             detail = (nday_check.stderr or nday_check.stdout).strip()
             errors.append(f"NDAY PACK: {detail}")
 
-    project_files = [skill, readme, catalog]
+    project_files = [skill, catalog]
     template_dir = root.parent
     templates = sorted(template_dir.glob("OMNI-SADA*.txt"))
     template_names = {path.name for path in templates}

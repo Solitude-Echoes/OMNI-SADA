@@ -1108,7 +1108,7 @@ vuln_report.html/src_submission.html/findings_index.html/evidence_index.html 全
     - zc2：补充所有漏洞的完整测试过程、payload、请求/响应包
     - zc3：更新确认漏洞列表（排除误报）、补充横向拓展发现、更新利用链。最终漏洞列表按高危→中危→低危排序，VULN-01从1开始重新连续编号
     - zc4：生成最终HTML漏洞报告（严格遵循第六节格式）
-    - zc5：补充所有漏洞的Python验证脚本
+    - zc5：补充所有漏洞的Python验证脚本，遵守复测脚本模板纪律（TOOL-FIX-001 实测晋升）：断言必须观测原始状态码，禁止自动跟随重定向（requests 一律 allow_redirects=False；urllib 自定义 HTTPRedirectHandler.redirect_request 返回 None）；urllib 的 SSL context 只能经 HTTPSHandler(context=...) 注入 build_opener，禁止传给 open()；网络层异常按状态码 0 记录并打印原因；零确认漏洞场景复测 R5 已验证的防护基线断言，PASS 表示防护仍有效而非漏洞判定
 26. zc4 HTML报告漏洞排序：高危→中危→低危，序号从VULN-01开始连续编号
 27. zc4 HTML报告每个漏洞卡片必须包含完整内容：
     - 漏洞序号（VULN-01至VULN-XX）
@@ -1639,6 +1639,11 @@ vuln_report.html/src_submission.html/findings_index.html/evidence_index.html 全
 28. 输出文件（全部放在 zc5/ 中）：
     - zc5_vuln_01.py ~ zc5_vuln_N.py — 每个漏洞的独立验证脚本
     - zc5_batch_verify.py — 一键批量验证
+29. 复测脚本模板纪律（TOOL-FIX-001 实测晋升）：
+    - 断言必须观测原始状态码，禁止自动跟随重定向：requests 一律 allow_redirects=False；urllib 自定义 HTTPRedirectHandler.redirect_request 返回 None
+    - urllib 的 SSL context 只能经 HTTPSHandler(context=...) 注入 build_opener，禁止传给 open()
+    - 网络层异常按状态码 0 记录并打印原因，不吞异常、不伪造通过
+    - 零确认漏洞场景复测对象为 R5 已验证的防护基线断言（如 HTTP 明文强跳 301、敏感路径阻断 403/404、软404基线不漂移），PASS 表示防护仍有效，不是漏洞判定
 
 八、第一轮内查漏补缺复核清单（非五轮第二轮）
 
@@ -3628,6 +3633,7 @@ G5 报告完整性门（zc4→zc5）：漏洞序号连续+排序正确（高→�
     - zc3（复核去误）canonical输出文件：confirmed_vulns.md、false_positives.md、verified_requests.md、exploitation_guide.md、exploit_chain.md、pending_risk_pool.md、hardening_notes.md、src_triage.md、coverage_note.md、platform_submission_gate.md、confirmed_chains.md、rejected_chains.md、src_target_review.md、submission_quality_gate.md、rejection_risk.md、execution_receipt.json、round_execution_ledger.md、standards_mapping.md、findings_consistency.json、session_retrospective.md、round_feedback_delta.json、deepening_cycle_ledger.json、learning_candidates.json。可额外生成 `bonus_points.md`，但必须归并到hardening_notes/src_triage且不计入53项硬门。
     - zc4（报告生成）输出文件：vuln_report.html、src_submission.html、findings_index.html、evidence_index.html（按漏洞分组展示所有12项证据/支持代码高亮/证据编号可点击跳转/页面顶部漏洞列表索引/字段映射vuln_id→vuln_title(EVID-02)→vuln_asset(EVID-01)→vuln_precondition(EVID-03)→vuln_normal_request(EVID-04)→vuln_attack_request(EVID-05)→vuln_ab_comparison(EVID-06)→vuln_expected_actual(EVID-07)→vuln_impact(EVID-08)→vuln_false_positive(EVID-09)→vuln_safety(EVID-10)→vuln_fix(EVID-11)→vuln_script(EVID-12)→vuln_severity→vuln_status）、platform_submission_index.html（按平台分组展示已提交漏洞/每个平台一个区块/含提交ID/提交时间/审核状态/审核结果/支持按状态筛选）、src_submission.md（Markdown版本用于平台不支持HTML时提交）
     - zc5（脚本打包）canonical输出文件：zc5_batch_verify.py（一键批量验证）、requirements.txt、README.md。可额外生成zc5_vuln_01.py至zc5_vuln_XX.py和 `poc_scripts/`，但须由zc5_batch_verify.py统一调度、敏感参数使用环境变量且不计入53项硬门。
+    - zc5 复测脚本模板纪律（TOOL-FIX-001 实测晋升）：断言必须观测原始状态码，禁止自动跟随重定向（requests 一律 allow_redirects=False；urllib 自定义 HTTPRedirectHandler.redirect_request 返回 None）；urllib 的 SSL context 只能经 HTTPSHandler(context=...) 注入 build_opener，禁止传给 open()；网络层异常按状态码 0 记录并打印原因；零确认漏洞场景复测 R5 已验证的防护基线断言，PASS 表示防护仍有效而非漏洞判定
     - 补充五轮发现的所有攻击面、API接口、敏感文件、信息泄露、子域名资产；补充所有漏洞的完整测试过程、payload、请求/响应包；更新确认漏洞列表（排除误报）、补充横向拓展发现、更新利用链、更新SRC_SCORE和HUNT_SCORE评分和可提交性结论。最终漏洞列表按高危→中危→低危排序，VULN-01从1开始重新连续编号
 30. zc4 HTML报告漏洞排序：高危→中危→低危，序号从VULN-01开始连续编号
 31. zc4 HTML报告每个漏洞卡片必须包含完整内容：
@@ -4238,6 +4244,11 @@ G5 报告完整性门（zc4→zc5）：漏洞序号连续+排序正确（高→�
     - zc5_batch_verify.py — 一键批量验证
     - requirements.txt — 依赖列表
     - README.md — 使用说明（环境要求、运行方法、输出说明、注意事项）
+30. 复测脚本模板纪律（TOOL-FIX-001 实测晋升）：
+    - 断言必须观测原始状态码，禁止自动跟随重定向：requests 一律 allow_redirects=False；urllib 自定义 HTTPRedirectHandler.redirect_request 返回 None
+    - urllib 的 SSL context 只能经 HTTPSHandler(context=...) 注入 build_opener，禁止传给 open()
+    - 网络层异常按状态码 0 记录并打印原因，不吞异常、不伪造通过
+    - 零确认漏洞场景复测对象为 R5 已验证的防护基线断言（如 HTTP 明文强跳 301、敏感路径阻断 403/404、软404基线不漂移），PASS 表示防护仍有效，不是漏洞判定
 
 八、第一轮内查漏补缺复核清单（非五轮第二轮）
 
