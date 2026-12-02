@@ -16,7 +16,7 @@ OMNI-SADA 是一套面向授权安全测试的全域安全攻防智能体，采�
 
 兼容 Agent Skills 开放格式，可在 **ZCode**、OpenCode、Claude Code、Codex、TRAE 等客户端直接安装使用。
 
-![OMNI-SADA 全域安全攻防智能体架构总览](docs/omni-sada-architecture.svg)
+![OMNI-SADA 全域安全攻防智能体架构总览](https://norah.oss-cn-hangzhou.aliyuncs.com/SEC_NoteBook/20261203022018.svg)
 
 ## 核心能力
 
