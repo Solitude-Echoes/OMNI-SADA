@@ -1,0 +1,1484 @@
+{
+  "duplicates": {
+    "exact": 3521,
+    "near": 447,
+    "unique": 69205
+  },
+  "files": {
+    "ai-app-all.md": {
+      "audit_signals": {
+        "author-or-source-marker": 11,
+        "external-source-url": 16,
+        "file-level-upstream-attribution": 26,
+        "generated-content-marker": 1,
+        "official-source-url": 6,
+        "reference-marker": 4
+      },
+      "average_trust_score": 72.64,
+      "duplicates": {
+        "near": 1,
+        "unique": 54
+      },
+      "minimum_trust_score": 62,
+      "sections": 55,
+      "trust_grades": {
+        "B": 54,
+        "C": 1
+      }
+    },
+    "ai-data-identity-model-all.md": {
+      "audit_signals": {
+        "author-or-source-marker": 12,
+        "external-source-url": 43,
+        "file-level-official-attribution": 16,
+        "license-marker": 1,
+        "official-source-url": 4,
+        "reference-marker": 2
+      },
+      "average_trust_score": 73.07,
+      "duplicates": {
+        "exact": 1,
+        "near": 1,
+        "unique": 68
+      },
+      "minimum_trust_score": 72,
+      "sections": 70,
+      "trust_grades": {
+        "B": 70
+      }
+    },
+    "ai-security-combined.md": {
+      "audit_signals": {
+        "author-or-source-marker": 25,
+        "external-source-url": 58,
+        "file-level-official-attribution": 40,
+        "generated-content-marker": 4,
+        "official-source-url": 12,
+        "prompt-like-content": 1,
+        "reference-marker": 2
+      },
+      "average_trust_score": 72.78,
+      "duplicates": {
+        "near": 1,
+        "unique": 122
+      },
+      "minimum_trust_score": 59,
+      "sections": 123,
+      "trust_grades": {
+        "B": 118,
+        "C": 5
+      }
+    },
+    "codeaudit-language-sink-atlas.md": {
+      "audit_signals": {
+        "author-or-source-marker": 3,
+        "file-level-upstream-attribution": 62,
+        "reference-marker": 1
+      },
+      "average_trust_score": 78.03,
+      "duplicates": {
+        "unique": 65
+      },
+      "minimum_trust_score": 78,
+      "sections": 65,
+      "trust_grades": {
+        "B": 65
+      }
+    },
+    "direction-advanced-exploits.md": {
+      "audit_signals": {
+        "author-or-source-marker": 174,
+        "external-source-url": 10,
+        "file-level-upstream-attribution": 3756,
+        "file-manual-verification": 4166,
+        "license-marker": 1,
+        "official-source-url": 1,
+        "placeholder-content": 1,
+        "prompt-like-content": 8,
+        "reference-marker": 134,
+        "upstream-path-attribution": 248
+      },
+      "average_trust_score": 64.95,
+      "duplicates": {
+        "near": 1,
+        "unique": 4165
+      },
+      "minimum_trust_score": 47,
+      "sections": 4166,
+      "trust_grades": {
+        "B": 1,
+        "C": 4157,
+        "D": 8
+      }
+    },
+    "direction-anthropic-01-ad-and-red-team.md": {
+      "audit_signals": {
+        "author-or-source-marker": 329,
+        "external-source-url": 22,
+        "file-level-upstream-attribution": 877,
+        "license-marker": 83,
+        "official-source-url": 20,
+        "placeholder-content": 2,
+        "prompt-like-content": 2,
+        "reference-marker": 46
+      },
+      "average_trust_score": 62.25,
+      "duplicates": {
+        "exact": 25,
+        "near": 31,
+        "unique": 1163
+      },
+      "minimum_trust_score": 45,
+      "sections": 1219,
+      "trust_grades": {
+        "B": 10,
+        "C": 1207,
+        "D": 2
+      }
+    },
+    "direction-anthropic-02-cloud-and-container.md": {
+      "audit_signals": {
+        "author-or-source-marker": 387,
+        "external-source-url": 26,
+        "file-level-upstream-attribution": 1243,
+        "generated-content-marker": 1,
+        "license-marker": 116,
+        "official-source-url": 10,
+        "reference-marker": 55
+      },
+      "average_trust_score": 62.19,
+      "duplicates": {
+        "exact": 8,
+        "near": 47,
+        "unique": 1599
+      },
+      "minimum_trust_score": 51,
+      "sections": 1654,
+      "trust_grades": {
+        "B": 4,
+        "C": 1649,
+        "D": 1
+      }
+    },
+    "direction-anthropic-03-malware-and-forensics.md": {
+      "audit_signals": {
+        "author-or-source-marker": 293,
+        "external-source-url": 34,
+        "file-level-upstream-attribution": 1237,
+        "file-manual-verification": 1562,
+        "generated-content-marker": 1,
+        "license-marker": 114,
+        "official-source-url": 10,
+        "reference-marker": 73
+      },
+      "average_trust_score": 59.35,
+      "duplicates": {
+        "exact": 9,
+        "near": 43,
+        "unique": 1510
+      },
+      "minimum_trust_score": 51,
+      "sections": 1562,
+      "trust_grades": {
+        "C": 1561,
+        "D": 1
+      }
+    },
+    "direction-anthropic-04-network-and-incident-response.md": {
+      "audit_signals": {
+        "author-or-source-marker": 305,
+        "external-source-url": 15,
+        "file-level-upstream-attribution": 1081,
+        "generated-content-marker": 3,
+        "license-marker": 99,
+        "official-source-url": 12,
+        "placeholder-content": 3,
+        "reference-marker": 45
+      },
+      "average_trust_score": 62.17,
+      "duplicates": {
+        "exact": 16,
+        "near": 38,
+        "unique": 1350
+      },
+      "minimum_trust_score": 51,
+      "sections": 1404,
+      "trust_grades": {
+        "B": 5,
+        "C": 1396,
+        "D": 3
+      }
+    },
+    "direction-anthropic-05-vulnmgmt-and-devsecops.md": {
+      "audit_signals": {
+        "author-or-source-marker": 170,
+        "external-source-url": 11,
+        "file-level-upstream-attribution": 802,
+        "generated-content-marker": 1,
+        "license-marker": 77,
+        "official-source-url": 12,
+        "reference-marker": 42
+      },
+      "average_trust_score": 62.23,
+      "duplicates": {
+        "exact": 10,
+        "near": 30,
+        "unique": 949
+      },
+      "minimum_trust_score": 53,
+      "sections": 989,
+      "trust_grades": {
+        "B": 4,
+        "C": 984,
+        "D": 1
+      }
+    },
+    "direction-anthropic-06-threatintel-and-deception.md": {
+      "audit_signals": {
+        "author-or-source-marker": 225,
+        "external-source-url": 28,
+        "file-level-upstream-attribution": 644,
+        "license-marker": 62,
+        "official-source-url": 17,
+        "placeholder-content": 1,
+        "reference-marker": 50
+      },
+      "average_trust_score": 62.32,
+      "duplicates": {
+        "exact": 5,
+        "near": 29,
+        "unique": 868
+      },
+      "minimum_trust_score": 57,
+      "sections": 902,
+      "trust_grades": {
+        "B": 3,
+        "C": 899
+      }
+    },
+    "direction-anthropic-07-mobile-and-ot-ics.md": {
+      "audit_signals": {
+        "author-or-source-marker": 147,
+        "external-source-url": 6,
+        "file-level-upstream-attribution": 456,
+        "license-marker": 49,
+        "official-source-url": 2,
+        "reference-marker": 28
+      },
+      "average_trust_score": 62.23,
+      "duplicates": {
+        "exact": 1,
+        "near": 4,
+        "unique": 600
+      },
+      "minimum_trust_score": 62,
+      "sections": 605,
+      "trust_grades": {
+        "B": 1,
+        "C": 604
+      }
+    },
+    "direction-anthropic-08-compliance-and-ztna.md": {
+      "audit_signals": {
+        "author-or-source-marker": 172,
+        "external-source-url": 10,
+        "file-level-upstream-attribution": 706,
+        "license-marker": 60,
+        "official-source-url": 6,
+        "reference-marker": 28
+      },
+      "average_trust_score": 62.19,
+      "duplicates": {
+        "exact": 23,
+        "near": 34,
+        "unique": 831
+      },
+      "minimum_trust_score": 62,
+      "sections": 888,
+      "trust_grades": {
+        "B": 2,
+        "C": 886
+      }
+    },
+    "direction-anthropic-08-web-api-testing.md": {
+      "audit_signals": {
+        "author-or-source-marker": 348,
+        "external-source-url": 6,
+        "file-level-upstream-attribution": 946,
+        "license-marker": 87,
+        "official-source-url": 7,
+        "placeholder-content": 1,
+        "prompt-like-content": 6,
+        "reference-marker": 41
+      },
+      "average_trust_score": 62.09,
+      "duplicates": {
+        "exact": 2,
+        "near": 19,
+        "unique": 1280
+      },
+      "minimum_trust_score": 45,
+      "sections": 1301,
+      "trust_grades": {
+        "B": 2,
+        "C": 1293,
+        "D": 6
+      }
+    },
+    "direction-anthropic-09-detection-and-endpoint.md": {
+      "audit_signals": {
+        "author-or-source-marker": 259,
+        "external-source-url": 16,
+        "file-level-upstream-attribution": 1099,
+        "generated-content-marker": 1,
+        "license-marker": 114,
+        "official-source-url": 8,
+        "prompt-like-content": 4,
+        "reference-marker": 45
+      },
+      "average_trust_score": 62.15,
+      "duplicates": {
+        "exact": 37,
+        "near": 49,
+        "unique": 1285
+      },
+      "minimum_trust_score": 45,
+      "sections": 1371,
+      "trust_grades": {
+        "B": 6,
+        "C": 1360,
+        "D": 5
+      }
+    },
+    "direction-anthropic-10-ai-and-ransomware-phishing.md": {
+      "audit_signals": {
+        "author-or-source-marker": 65,
+        "external-source-url": 3,
+        "file-level-upstream-attribution": 239,
+        "license-marker": 25,
+        "official-source-url": 7,
+        "prompt-like-content": 1,
+        "reference-marker": 12
+      },
+      "average_trust_score": 62.28,
+      "duplicates": {
+        "near": 7,
+        "unique": 298
+      },
+      "minimum_trust_score": 45,
+      "sections": 305,
+      "trust_grades": {
+        "B": 3,
+        "C": 301,
+        "D": 1
+      }
+    },
+    "direction-anthropic-mitre-coverage-reference.md": {
+      "audit_signals": {
+        "author-or-source-marker": 9,
+        "external-source-url": 1,
+        "file-level-official-attribution": 38,
+        "generated-content-marker": 1,
+        "license-marker": 1,
+        "official-source-url": 17,
+        "prompt-like-content": 1,
+        "reference-marker": 3
+      },
+      "average_trust_score": 64.35,
+      "duplicates": {
+        "near": 1,
+        "unique": 61
+      },
+      "minimum_trust_score": 45,
+      "sections": 62,
+      "trust_grades": {
+        "B": 14,
+        "C": 47,
+        "D": 1
+      }
+    },
+    "direction-av-evasion-skills.md": {
+      "audit_signals": {
+        "author-or-source-marker": 73,
+        "external-source-url": 14,
+        "generated-content-marker": 3,
+        "license-marker": 1,
+        "reference-marker": 69,
+        "upstream-path-attribution": 2
+      },
+      "average_trust_score": 65.19,
+      "duplicates": {
+        "exact": 2,
+        "near": 2,
+        "unique": 1653
+      },
+      "minimum_trust_score": 55,
+      "sections": 1657,
+      "trust_grades": {
+        "B": 12,
+        "C": 1645
+      }
+    },
+    "direction-av-evasion-tools.md": {
+      "audit_signals": {
+        "author-or-source-marker": 5,
+        "external-source-url": 7,
+        "file-level-upstream-attribution": 79,
+        "reference-marker": 6,
+        "upstream-path-attribution": 4
+      },
+      "average_trust_score": 72.13,
+      "duplicates": {
+        "near": 1,
+        "unique": 92
+      },
+      "minimum_trust_score": 70,
+      "sections": 93,
+      "trust_grades": {
+        "B": 93
+      }
+    },
+    "direction-binary.md": {
+      "audit_signals": {
+        "author-or-source-marker": 2,
+        "file-level-upstream-attribution": 99,
+        "generated-content-marker": 1,
+        "reference-marker": 2,
+        "upstream-path-attribution": 1
+      },
+      "average_trust_score": 71.94,
+      "duplicates": {
+        "unique": 101
+      },
+      "minimum_trust_score": 62,
+      "sections": 101,
+      "trust_grades": {
+        "B": 100,
+        "C": 1
+      }
+    },
+    "direction-blockchain.md": {
+      "audit_signals": {
+        "author-or-source-marker": 18,
+        "external-source-url": 21,
+        "file-level-upstream-attribution": 448,
+        "generated-content-marker": 1,
+        "reference-marker": 14,
+        "upstream-path-attribution": 46
+      },
+      "average_trust_score": 71.9,
+      "duplicates": {
+        "near": 7,
+        "unique": 515
+      },
+      "minimum_trust_score": 62,
+      "sections": 522,
+      "trust_grades": {
+        "B": 521,
+        "C": 1
+      }
+    },
+    "direction-cloud.md": {
+      "audit_signals": {
+        "author-or-source-marker": 5,
+        "file-level-upstream-attribution": 119,
+        "license-marker": 2,
+        "reference-marker": 1,
+        "upstream-path-attribution": 1
+      },
+      "average_trust_score": 72.05,
+      "duplicates": {
+        "near": 1,
+        "unique": 123
+      },
+      "minimum_trust_score": 72,
+      "sections": 124,
+      "trust_grades": {
+        "B": 124
+      }
+    },
+    "direction-compliance.md": {
+      "audit_signals": {
+        "author-or-source-marker": 2,
+        "file-level-upstream-attribution": 105,
+        "reference-marker": 2,
+        "upstream-path-attribution": 1
+      },
+      "average_trust_score": 72.04,
+      "duplicates": {
+        "near": 1,
+        "unique": 106
+      },
+      "minimum_trust_score": 72,
+      "sections": 107,
+      "trust_grades": {
+        "B": 107
+      }
+    },
+    "direction-crypto.md": {
+      "audit_signals": {
+        "author-or-source-marker": 36,
+        "file-level-upstream-attribution": 74,
+        "generated-content-marker": 1,
+        "reference-marker": 2,
+        "upstream-path-attribution": 1
+      },
+      "average_trust_score": 71.95,
+      "duplicates": {
+        "unique": 110
+      },
+      "minimum_trust_score": 62,
+      "sections": 110,
+      "trust_grades": {
+        "B": 109,
+        "C": 1
+      }
+    },
+    "direction-ctf.md": {
+      "audit_signals": {
+        "author-or-source-marker": 213,
+        "external-source-url": 46,
+        "file-level-upstream-attribution": 2008,
+        "generated-content-marker": 6,
+        "license-marker": 27,
+        "placeholder-content": 1,
+        "prompt-like-content": 6,
+        "reference-marker": 532,
+        "upstream-path-attribution": 447
+      },
+      "average_trust_score": 67.24,
+      "duplicates": {
+        "near": 2,
+        "unique": 2675
+      },
+      "minimum_trust_score": 51,
+      "sections": 2677,
+      "trust_grades": {
+        "B": 494,
+        "C": 2177,
+        "D": 6
+      }
+    },
+    "direction-defense-modules.md": {
+      "audit_signals": {
+        "author-or-source-marker": 67,
+        "external-source-url": 195,
+        "file-level-upstream-attribution": 1949,
+        "generated-content-marker": 3,
+        "license-marker": 14,
+        "official-source-url": 222,
+        "placeholder-content": 2,
+        "reference-marker": 5,
+        "upstream-path-attribution": 41
+      },
+      "average_trust_score": 67.7,
+      "duplicates": {
+        "near": 1,
+        "unique": 2426
+      },
+      "minimum_trust_score": 55,
+      "sections": 2427,
+      "trust_grades": {
+        "B": 388,
+        "C": 2039
+      }
+    },
+    "direction-devsecops.md": {
+      "audit_signals": {
+        "author-or-source-marker": 12,
+        "file-level-upstream-attribution": 98,
+        "generated-content-marker": 2,
+        "license-marker": 4,
+        "reference-marker": 2,
+        "upstream-path-attribution": 1
+      },
+      "average_trust_score": 71.93,
+      "duplicates": {
+        "near": 1,
+        "unique": 109
+      },
+      "minimum_trust_score": 62,
+      "sections": 110,
+      "trust_grades": {
+        "B": 108,
+        "C": 2
+      }
+    },
+    "direction-dfir-blue-team.md": {
+      "audit_signals": {
+        "author-or-source-marker": 1455,
+        "external-source-url": 484,
+        "file-level-upstream-attribution": 20742,
+        "generated-content-marker": 12,
+        "license-marker": 819,
+        "official-source-url": 429,
+        "placeholder-content": 17,
+        "reference-marker": 1288,
+        "upstream-path-attribution": 4
+      },
+      "average_trust_score": 67.33,
+      "duplicates": {
+        "exact": 65,
+        "near": 7,
+        "unique": 22967
+      },
+      "minimum_trust_score": 57,
+      "sections": 23039,
+      "trust_grades": {
+        "B": 1520,
+        "C": 21519
+      }
+    },
+    "direction-dictionaries.md": {
+      "audit_signals": {
+        "author-or-source-marker": 2,
+        "placeholder-content": 5,
+        "reference-marker": 1
+      },
+      "average_trust_score": 63.12,
+      "duplicates": {
+        "near": 4,
+        "unique": 12
+      },
+      "minimum_trust_score": 60,
+      "sections": 16,
+      "trust_grades": {
+        "C": 16
+      }
+    },
+    "direction-forensics.md": {
+      "audit_signals": {
+        "author-or-source-marker": 5,
+        "file-level-upstream-attribution": 111,
+        "reference-marker": 1,
+        "upstream-path-attribution": 1
+      },
+      "average_trust_score": 72.02,
+      "duplicates": {
+        "near": 1,
+        "unique": 115
+      },
+      "minimum_trust_score": 72,
+      "sections": 116,
+      "trust_grades": {
+        "B": 116
+      }
+    },
+    "direction-iot.md": {
+      "audit_signals": {
+        "author-or-source-marker": 1,
+        "file-level-upstream-attribution": 77,
+        "reference-marker": 2,
+        "upstream-path-attribution": 1
+      },
+      "average_trust_score": 72.05,
+      "duplicates": {
+        "near": 1,
+        "unique": 77
+      },
+      "minimum_trust_score": 72,
+      "sections": 78,
+      "trust_grades": {
+        "B": 78
+      }
+    },
+    "direction-js-reverse.md": {
+      "audit_signals": {
+        "author-or-source-marker": 39,
+        "external-source-url": 1,
+        "file-level-upstream-attribution": 775,
+        "reference-marker": 30,
+        "upstream-path-attribution": 3
+      },
+      "average_trust_score": 72.07,
+      "duplicates": {
+        "unique": 816
+      },
+      "minimum_trust_score": 70,
+      "sections": 816,
+      "trust_grades": {
+        "B": 816
+      }
+    },
+    "direction-mobile.md": {
+      "audit_signals": {
+        "author-or-source-marker": 1,
+        "file-level-upstream-attribution": 63,
+        "reference-marker": 2,
+        "upstream-path-attribution": 1
+      },
+      "average_trust_score": 72.06,
+      "duplicates": {
+        "near": 1,
+        "unique": 63
+      },
+      "minimum_trust_score": 72,
+      "sections": 64,
+      "trust_grades": {
+        "B": 64
+      }
+    },
+    "direction-nday-expanded.md": {
+      "audit_signals": {
+        "author-or-source-marker": 6,
+        "file-level-upstream-attribution": 71,
+        "reference-marker": 5
+      },
+      "average_trust_score": 78.13,
+      "duplicates": {
+        "unique": 77
+      },
+      "minimum_trust_score": 78,
+      "sections": 77,
+      "trust_grades": {
+        "B": 77
+      }
+    },
+    "direction-nday-index.md": {
+      "audit_signals": {
+        "author-or-source-marker": 3,
+        "file-level-upstream-attribution": 23,
+        "official-source-url": 1,
+        "reference-marker": 3
+      },
+      "average_trust_score": 78.46,
+      "duplicates": {
+        "unique": 26
+      },
+      "minimum_trust_score": 78,
+      "sections": 26,
+      "trust_grades": {
+        "A": 1,
+        "B": 25
+      }
+    },
+    "direction-payload-library.md": {
+      "audit_signals": {
+        "author-or-source-marker": 3,
+        "external-source-url": 6,
+        "file-manual-verification": 38,
+        "reference-marker": 2
+      },
+      "average_trust_score": 68.82,
+      "duplicates": {
+        "near": 1,
+        "unique": 37
+      },
+      "minimum_trust_score": 68,
+      "sections": 38,
+      "trust_grades": {
+        "B": 8,
+        "C": 30
+      }
+    },
+    "direction-pentest-code-audit-and-ghsa-all.md": {
+      "audit_signals": {
+        "author-or-source-marker": 55,
+        "external-source-url": 20,
+        "generated-content-marker": 1,
+        "placeholder-content": 2,
+        "reference-marker": 22,
+        "upstream-path-attribution": 13
+      },
+      "average_trust_score": 59.39,
+      "duplicates": {
+        "near": 6,
+        "unique": 697
+      },
+      "minimum_trust_score": 49,
+      "sections": 703,
+      "trust_grades": {
+        "C": 702,
+        "D": 1
+      }
+    },
+    "direction-pentest-hack-skills-ad-cloud-mobile-binary.md": {
+      "audit_signals": {
+        "author-or-source-marker": 13,
+        "file-level-upstream-attribution": 426,
+        "reference-marker": 28,
+        "upstream-path-attribution": 39
+      },
+      "average_trust_score": 61.9,
+      "duplicates": {
+        "exact": 131,
+        "near": 1,
+        "unique": 346
+      },
+      "minimum_trust_score": 59,
+      "sections": 478,
+      "trust_grades": {
+        "C": 478
+      }
+    },
+    "direction-pentest-hack-skills-malware-crypto-network-ai.md": {
+      "audit_signals": {
+        "author-or-source-marker": 23,
+        "external-source-url": 4,
+        "file-level-upstream-attribution": 764,
+        "placeholder-content": 1,
+        "prompt-like-content": 5,
+        "reference-marker": 30,
+        "upstream-path-attribution": 46
+      },
+      "average_trust_score": 61.83,
+      "duplicates": {
+        "exact": 209,
+        "unique": 623
+      },
+      "minimum_trust_score": 43,
+      "sections": 832,
+      "trust_grades": {
+        "C": 827,
+        "D": 5
+      }
+    },
+    "direction-pentest-hack-skills-web-injection-auth-recon.md": {
+      "audit_signals": {
+        "author-or-source-marker": 98,
+        "external-source-url": 2,
+        "file-level-upstream-attribution": 1332,
+        "license-marker": 1,
+        "official-source-url": 1,
+        "reference-marker": 47,
+        "upstream-path-attribution": 81
+      },
+      "average_trust_score": 61.94,
+      "duplicates": {
+        "exact": 410,
+        "near": 1,
+        "unique": 1090
+      },
+      "minimum_trust_score": 59,
+      "sections": 1501,
+      "trust_grades": {
+        "C": 1501
+      }
+    },
+    "direction-pentest-penetration-skill-all.md": {
+      "audit_signals": {
+        "author-or-source-marker": 232,
+        "external-source-url": 18,
+        "file-level-upstream-attribution": 1570,
+        "license-marker": 2,
+        "official-source-url": 3,
+        "placeholder-content": 1,
+        "reference-marker": 71,
+        "upstream-path-attribution": 1
+      },
+      "average_trust_score": 62.1,
+      "duplicates": {
+        "exact": 7,
+        "near": 4,
+        "unique": 1800
+      },
+      "minimum_trust_score": 57,
+      "sections": 1811,
+      "trust_grades": {
+        "B": 1,
+        "C": 1810
+      }
+    },
+    "direction-pentest-pentest-tools-cn-skills.md": {
+      "audit_signals": {
+        "author-or-source-marker": 3,
+        "external-source-url": 1,
+        "file-level-upstream-attribution": 86,
+        "license-marker": 1,
+        "reference-marker": 8
+      },
+      "average_trust_score": 62.19,
+      "duplicates": {
+        "exact": 4,
+        "near": 1,
+        "unique": 85
+      },
+      "minimum_trust_score": 62,
+      "sections": 90,
+      "trust_grades": {
+        "C": 90
+      }
+    },
+    "direction-pentest-pentest-tools-reference.md": {
+      "audit_signals": {
+        "author-or-source-marker": 1,
+        "file-level-upstream-attribution": 13,
+        "reference-marker": 3,
+        "upstream-path-attribution": 1
+      },
+      "average_trust_score": 62.43,
+      "duplicates": {
+        "unique": 14
+      },
+      "minimum_trust_score": 62,
+      "sections": 14,
+      "trust_grades": {
+        "C": 14
+      }
+    },
+    "direction-pentest-pentest-tools-single-skills.md": {
+      "audit_signals": {
+        "author-or-source-marker": 154,
+        "external-source-url": 6,
+        "file-level-upstream-attribution": 1243,
+        "license-marker": 11,
+        "official-source-url": 1,
+        "placeholder-content": 1,
+        "prompt-like-content": 1,
+        "reference-marker": 83,
+        "upstream-path-attribution": 56
+      },
+      "average_trust_score": 62.03,
+      "duplicates": {
+        "exact": 231,
+        "near": 9,
+        "unique": 1204
+      },
+      "minimum_trust_score": 48,
+      "sections": 1444,
+      "trust_grades": {
+        "C": 1443,
+        "D": 1
+      }
+    },
+    "direction-pentest-pentest300-ad-network-redteam.md": {
+      "audit_signals": {
+        "author-or-source-marker": 222,
+        "file-level-upstream-attribution": 634,
+        "reference-marker": 4
+      },
+      "average_trust_score": 62.01,
+      "duplicates": {
+        "exact": 466,
+        "near": 2,
+        "unique": 388
+      },
+      "minimum_trust_score": 62,
+      "sections": 856,
+      "trust_grades": {
+        "C": 856
+      }
+    },
+    "direction-pentest-pentest300-cloud-malware-osint-ot-vuln.md": {
+      "audit_signals": {
+        "author-or-source-marker": 257,
+        "file-level-upstream-attribution": 794,
+        "reference-marker": 6
+      },
+      "average_trust_score": 62.01,
+      "duplicates": {
+        "exact": 572,
+        "near": 1,
+        "unique": 478
+      },
+      "minimum_trust_score": 62,
+      "sections": 1051,
+      "trust_grades": {
+        "C": 1051
+      }
+    },
+    "direction-pentest-pentest300-web-mobile-ai.md": {
+      "audit_signals": {
+        "author-or-source-marker": 185,
+        "file-level-upstream-attribution": 626,
+        "reference-marker": 4
+      },
+      "average_trust_score": 62.01,
+      "duplicates": {
+        "exact": 433,
+        "near": 1,
+        "unique": 377
+      },
+      "minimum_trust_score": 62,
+      "sections": 811,
+      "trust_grades": {
+        "C": 811
+      }
+    },
+    "direction-poc-lab.md": {
+      "audit_signals": {
+        "author-or-source-marker": 58,
+        "external-source-url": 43,
+        "file-level-upstream-attribution": 730,
+        "generated-content-marker": 1,
+        "official-source-url": 13,
+        "reference-marker": 49
+      },
+      "average_trust_score": 67.33,
+      "duplicates": {
+        "near": 1,
+        "unique": 815
+      },
+      "minimum_trust_score": 57,
+      "sections": 816,
+      "trust_grades": {
+        "B": 59,
+        "C": 757
+      }
+    },
+    "direction-re-assistant.md": {
+      "audit_signals": {
+        "author-or-source-marker": 67,
+        "external-source-url": 13,
+        "file-level-upstream-attribution": 790,
+        "generated-content-marker": 1,
+        "official-source-url": 1,
+        "reference-marker": 62,
+        "upstream-path-attribution": 8
+      },
+      "average_trust_score": 67.21,
+      "duplicates": {
+        "near": 3,
+        "unique": 869
+      },
+      "minimum_trust_score": 57,
+      "sections": 872,
+      "trust_grades": {
+        "B": 66,
+        "C": 806
+      }
+    },
+    "direction-redteam.md": {
+      "audit_signals": {
+        "author-or-source-marker": 2,
+        "file-level-upstream-attribution": 140,
+        "reference-marker": 2,
+        "upstream-path-attribution": 1
+      },
+      "average_trust_score": 72.03,
+      "duplicates": {
+        "near": 1,
+        "unique": 141
+      },
+      "minimum_trust_score": 72,
+      "sections": 142,
+      "trust_grades": {
+        "B": 142
+      }
+    },
+    "direction-reverse.md": {
+      "audit_signals": {
+        "author-or-source-marker": 1,
+        "file-level-upstream-attribution": 68,
+        "reference-marker": 1,
+        "upstream-path-attribution": 1
+      },
+      "average_trust_score": 72.03,
+      "duplicates": {
+        "near": 2,
+        "unique": 67
+      },
+      "minimum_trust_score": 72,
+      "sections": 69,
+      "trust_grades": {
+        "B": 69
+      }
+    },
+    "direction-threat-intel.md": {
+      "audit_signals": {
+        "author-or-source-marker": 7,
+        "file-level-upstream-attribution": 101,
+        "generated-content-marker": 1,
+        "reference-marker": 1,
+        "upstream-path-attribution": 1
+      },
+      "average_trust_score": 71.93,
+      "duplicates": {
+        "near": 1,
+        "unique": 107
+      },
+      "minimum_trust_score": 62,
+      "sections": 108,
+      "trust_grades": {
+        "B": 107,
+        "C": 1
+      }
+    },
+    "direction-vuln-database.md": {
+      "audit_signals": {
+        "author-or-source-marker": 74,
+        "external-source-url": 39,
+        "official-source-url": 66,
+        "reference-marker": 102
+      },
+      "average_trust_score": 65.14,
+      "duplicates": {
+        "exact": 1,
+        "near": 1,
+        "unique": 6036
+      },
+      "minimum_trust_score": 65,
+      "sections": 6038,
+      "trust_grades": {
+        "B": 99,
+        "C": 5939
+      }
+    },
+    "direction-vulnclaw-agent.md": {
+      "audit_signals": {
+        "author-or-source-marker": 853,
+        "external-source-url": 469,
+        "generated-content-marker": 18,
+        "license-marker": 13,
+        "official-source-url": 79,
+        "prompt-like-content": 18,
+        "reference-marker": 218,
+        "upstream-path-attribution": 11
+      },
+      "average_trust_score": 66.1,
+      "duplicates": {
+        "exact": 851,
+        "near": 37,
+        "unique": 2400
+      },
+      "minimum_trust_score": 49,
+      "sections": 3288,
+      "trust_grades": {
+        "B": 283,
+        "C": 2989,
+        "D": 16
+      }
+    },
+    "direction-webpentest-tools.md": {
+      "audit_signals": {
+        "author-or-source-marker": 3,
+        "external-source-url": 1,
+        "file-level-upstream-attribution": 469,
+        "official-source-url": 1,
+        "placeholder-content": 2,
+        "reference-marker": 1
+      },
+      "average_trust_score": 72.0,
+      "duplicates": {
+        "near": 1,
+        "unique": 473
+      },
+      "minimum_trust_score": 68,
+      "sections": 474,
+      "trust_grades": {
+        "B": 472,
+        "C": 2
+      }
+    },
+    "main-entry-five-round-playbooks.md": {
+      "audit_signals": {
+        "author-or-source-marker": 5,
+        "file-level-upstream-attribution": 21,
+        "reference-marker": 3
+      },
+      "average_trust_score": 78.23,
+      "duplicates": {
+        "unique": 26
+      },
+      "minimum_trust_score": 78,
+      "sections": 26,
+      "trust_grades": {
+        "B": 26
+      }
+    },
+    "misc-combined.md": {
+      "audit_signals": {
+        "author-or-source-marker": 21,
+        "file-level-upstream-attribution": 327,
+        "generated-content-marker": 1,
+        "license-marker": 1,
+        "official-source-url": 3,
+        "prompt-like-content": 5,
+        "reference-marker": 12
+      },
+      "average_trust_score": 77.86,
+      "duplicates": {
+        "unique": 349
+      },
+      "minimum_trust_score": 62,
+      "sections": 349,
+      "trust_grades": {
+        "A": 1,
+        "B": 343,
+        "C": 5
+      }
+    },
+    "prompt-combined.md": {
+      "audit_signals": {
+        "author-or-source-marker": 12,
+        "external-source-url": 4,
+        "file-level-upstream-attribution": 24,
+        "generated-content-marker": 4,
+        "placeholder-content": 1,
+        "prompt-like-content": 1,
+        "reference-marker": 22
+      },
+      "average_trust_score": 77.97,
+      "duplicates": {
+        "near": 1,
+        "unique": 35
+      },
+      "minimum_trust_score": 55,
+      "sections": 36,
+      "trust_grades": {
+        "B": 35,
+        "C": 1
+      }
+    },
+    "reference-catalog.md": {
+      "audit_signals": {
+        "author-or-source-marker": 3,
+        "file-level-upstream-attribution": 9,
+        "reference-marker": 5
+      },
+      "average_trust_score": 77.83,
+      "duplicates": {
+        "unique": 12
+      },
+      "minimum_trust_score": 77,
+      "sections": 12,
+      "trust_grades": {
+        "B": 12
+      }
+    },
+    "security-standards-crosswalk.md": {
+      "audit_signals": {
+        "author-or-source-marker": 2,
+        "file-level-official-attribution": 7,
+        "official-source-url": 1
+      },
+      "average_trust_score": 79.5,
+      "duplicates": {
+        "unique": 10
+      },
+      "minimum_trust_score": 78,
+      "sections": 10,
+      "trust_grades": {
+        "A": 1,
+        "B": 9
+      }
+    },
+    "self-learning.md": {
+      "audit_signals": {
+        "author-or-source-marker": 5,
+        "file-level-upstream-attribution": 9,
+        "reference-marker": 9
+      },
+      "average_trust_score": 78.29,
+      "duplicates": {
+        "unique": 14
+      },
+      "minimum_trust_score": 77,
+      "sections": 14,
+      "trust_grades": {
+        "B": 14
+      }
+    },
+    "src-combined.md": {
+      "audit_signals": {
+        "author-or-source-marker": 11,
+        "external-source-url": 1,
+        "file-level-upstream-attribution": 183,
+        "generated-content-marker": 1,
+        "placeholder-content": 1,
+        "prompt-like-content": 2,
+        "reference-marker": 4
+      },
+      "average_trust_score": 77.83,
+      "duplicates": {
+        "near": 1,
+        "unique": 193
+      },
+      "minimum_trust_score": 55,
+      "sections": 194,
+      "trust_grades": {
+        "B": 192,
+        "C": 2
+      }
+    },
+    "src-platform-bounty-atlas.md": {
+      "audit_signals": {
+        "author-or-source-marker": 1,
+        "external-source-url": 5,
+        "file-level-upstream-attribution": 5,
+        "official-source-url": 1,
+        "reference-marker": 2
+      },
+      "average_trust_score": 80.17,
+      "duplicates": {
+        "unique": 12
+      },
+      "minimum_trust_score": 78,
+      "sections": 12,
+      "trust_grades": {
+        "A": 1,
+        "B": 11
+      }
+    },
+    "update-log.md": {
+      "audit_signals": {
+        "author-or-source-marker": 1,
+        "file-level-upstream-attribution": 3,
+        "license-marker": 1,
+        "reference-marker": 3
+      },
+      "average_trust_score": 79.0,
+      "duplicates": {
+        "unique": 4
+      },
+      "minimum_trust_score": 77,
+      "sections": 4,
+      "trust_grades": {
+        "B": 4
+      }
+    },
+    "update-mechanism.md": {
+      "audit_signals": {
+        "author-or-source-marker": 1,
+        "file-level-official-attribution": 21,
+        "official-source-url": 1,
+        "reference-marker": 10
+      },
+      "average_trust_score": 79.09,
+      "duplicates": {
+        "unique": 23
+      },
+      "minimum_trust_score": 77,
+      "sections": 23,
+      "trust_grades": {
+        "A": 1,
+        "B": 22
+      }
+    },
+    "web-code-audit-combined.md": {
+      "audit_signals": {
+        "author-or-source-marker": 40,
+        "file-level-upstream-attribution": 252,
+        "generated-content-marker": 1,
+        "reference-marker": 7,
+        "upstream-path-attribution": 5
+      },
+      "average_trust_score": 78.01,
+      "duplicates": {
+        "near": 1,
+        "unique": 291
+      },
+      "minimum_trust_score": 67,
+      "sections": 292,
+      "trust_grades": {
+        "B": 291,
+        "C": 1
+      }
+    },
+    "web-modern-safety.md": {
+      "audit_signals": {
+        "author-or-source-marker": 58,
+        "external-source-url": 1,
+        "file-level-upstream-attribution": 333,
+        "generated-content-marker": 1,
+        "license-marker": 1,
+        "official-source-url": 1,
+        "prompt-like-content": 1,
+        "reference-marker": 15,
+        "upstream-path-attribution": 10
+      },
+      "average_trust_score": 78.03,
+      "duplicates": {
+        "exact": 1,
+        "near": 1,
+        "unique": 391
+      },
+      "minimum_trust_score": 62,
+      "sections": 393,
+      "trust_grades": {
+        "A": 1,
+        "B": 390,
+        "C": 2
+      }
+    },
+    "web-recon-report.md": {
+      "audit_signals": {
+        "author-or-source-marker": 35,
+        "file-level-upstream-attribution": 332,
+        "generated-content-marker": 1,
+        "license-marker": 1,
+        "reference-marker": 4,
+        "upstream-path-attribution": 4
+      },
+      "average_trust_score": 78.0,
+      "duplicates": {
+        "near": 1,
+        "unique": 366
+      },
+      "minimum_trust_score": 67,
+      "sections": 367,
+      "trust_grades": {
+        "B": 366,
+        "C": 1
+      }
+    },
+    "web-specialized-atlas.md": {
+      "audit_signals": {
+        "author-or-source-marker": 30,
+        "generated-content-marker": 1,
+        "official-source-url": 1,
+        "reference-marker": 12,
+        "upstream-path-attribution": 4
+      },
+      "average_trust_score": 75.32,
+      "duplicates": {
+        "exact": 1,
+        "near": 1,
+        "unique": 369
+      },
+      "minimum_trust_score": 65,
+      "sections": 371,
+      "trust_grades": {
+        "B": 370,
+        "C": 1
+      }
+    },
+    "web-vuln-logic-api.md": {
+      "audit_signals": {
+        "author-or-source-marker": 40,
+        "external-source-url": 1,
+        "file-level-upstream-attribution": 692,
+        "official-source-url": 1,
+        "prompt-like-content": 2,
+        "reference-marker": 5,
+        "upstream-path-attribution": 8
+      },
+      "average_trust_score": 77.98,
+      "duplicates": {
+        "near": 1,
+        "unique": 732
+      },
+      "minimum_trust_score": 62,
+      "sections": 733,
+      "trust_grades": {
+        "B": 731,
+        "C": 2
+      }
+    }
+  },
+  "policy": "section-level-provenance-quality-and-duplicate-audit",
+  "reference_files": 70,
+  "schema": 1,
+  "score_notice": "Scores rank provenance evidence and content quality; they do not prove or disprove a vulnerability.",
+  "sections": 73173,
+  "source_scopes": {
+    "file": 52113,
+    "none": 10493,
+    "section": 10567
+  },
+  "source_tiers": {
+    "attributed-upstream": 1086,
+    "externally-cited": 1707,
+    "file-attributed-official": 122,
+    "file-attributed-upstream": 51991,
+    "internally-attributed": 6797,
+    "official-cited": 977,
+    "unverified-provenance": 10493
+  },
+  "trust_grades": {
+    "A": 6,
+    "B": 9236,
+    "C": 63873,
+    "D": 58
+  }
+}

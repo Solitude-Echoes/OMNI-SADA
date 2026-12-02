@@ -1,0 +1,13 @@
+# 内部交接文档（不进入开源仓库）
+OMNI-SADA.md
+
+# 可选 Nday 数据包（3.6GB，独立分发，不入库）
+omni-sada-nday-pack/
+
+# Python 运行缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 打包产物
+*.zip

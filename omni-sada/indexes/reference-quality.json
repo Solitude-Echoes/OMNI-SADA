@@ -1,0 +1,138 @@
+{
+  "schema": 1,
+  "policy": "preserve-all-content-rank-by-quality",
+  "description": "该文件只控制检索排序与风险提示，不删除、不屏蔽、不改写任何 reference 原文。",
+  "default": {
+    "classification": "core",
+    "weight": 1.0,
+    "tags": []
+  },
+  "rules": [
+    {
+      "file": "direction-payload-library.md",
+      "classification": "mixed-noise",
+      "weight": 0.45,
+      "tags": [
+        "upstream-mixed-content",
+        "prompt-like-samples",
+        "manual-verification-required"
+      ],
+      "reason": "文件包含有效载荷资料，也混入了上游提示词样例、叙事内容及与网络安全任务弱相关的片段；完整保留，仅在通用检索中降权。"
+    },
+    {
+      "file": "direction-dictionaries.md",
+      "classification": "data-heavy",
+      "weight": 0.55,
+      "tags": [
+        "large-enumeration-data",
+        "exact-match-preferred"
+      ],
+      "reason": "大规模字典数据适合精确搜索和按需读取，不宜在普通概念查询中占据前排。"
+    },
+    {
+      "file": "direction-dfir-blue-team.md",
+      "classification": "large-reference",
+      "weight": 0.85,
+      "tags": [
+        "large-file",
+        "section-first"
+      ],
+      "reason": "超大型综合资料，优先通过标题或正文命中定位后读取对应上下文。"
+    },
+    {
+      "file": "direction-ctf.md",
+      "classification": "large-reference",
+      "weight": 0.8,
+      "tags": [
+        "large-file",
+        "ctf-context",
+        "manual-transfer-check"
+      ],
+      "reason": "CTF 技法具有参考价值，但迁移到真实授权项目时需要重新确认适用性。"
+    },
+    {
+      "file": "direction-vulnclaw-agent.md",
+      "classification": "large-reference",
+      "weight": 0.85,
+      "tags": [
+        "large-file",
+        "section-first"
+      ],
+      "reason": "大型 Agent 资料，按标题和目标技术栈定位。"
+    },
+    {
+      "file": "direction-defense-modules.md",
+      "classification": "large-reference",
+      "weight": 0.9,
+      "tags": [
+        "large-file",
+        "defense-context"
+      ],
+      "reason": "大型防御模块资料，保留较高权重并建议按章节读取。"
+    },
+    {
+      "file": "direction-advanced-exploits.md",
+      "classification": "large-reference",
+      "weight": 0.85,
+      "tags": [
+        "large-file",
+        "advanced-technique",
+        "manual-verification-required"
+      ],
+      "reason": "高级利用资料需要结合版本、配置和授权边界验证，不作为无条件结论。"
+    },
+    {
+      "file": "direction-vuln-database.md",
+      "classification": "data-heavy",
+      "weight": 0.75,
+      "tags": [
+        "large-file",
+        "version-sensitive",
+        "external-verification-recommended"
+      ],
+      "reason": "漏洞条目随版本和时间变化，检索结果必须与当前版本及权威来源复核。"
+    },
+    {
+      "file": "direction-anthropic-03-malware-and-forensics.md",
+      "classification": "large-reference",
+      "weight": 0.75,
+      "tags": [
+        "large-file",
+        "upstream-agent-content",
+        "manual-verification-required"
+      ],
+      "reason": "上游 Agent/提示工程类资料可作补充，但不能覆盖 OMNI-SADA 的授权、证据和交付规则。"
+    },
+    {
+      "file": "direction-av-evasion-skills.md",
+      "classification": "specialized",
+      "weight": 0.75,
+      "tags": [
+        "large-file",
+        "specialized-scope",
+        "authorization-sensitive"
+      ],
+      "reason": "专项能力仅在明确授权范围和对应任务中提升优先级。"
+    }
+  ],
+  "noise_patterns": [
+    {
+      "name": "role-or-instruction-fragment",
+      "regex": "(?i)(ignore\\s+(all\\s+)?previous|system\\s+prompt|developer\\s+message|忽略(以上|之前|前面).{0,12}(指令|要求)|你是(一个|一名).{0,24}(助手|专家|模型))",
+      "weight": 0.55,
+      "tag": "prompt-like-fragment"
+    },
+    {
+      "name": "long-encoded-blob",
+      "regex": "(?:[A-Za-z0-9+/]{120,}={0,2}|[0-9a-fA-F]{160,})",
+      "weight": 0.7,
+      "tag": "encoded-or-generated-blob"
+    },
+    {
+      "name": "placeholder-heavy",
+      "regex": "(?i)(example\\.com|your[_ -]?(target|token|key|password)|changeme|xxx{3,}|<target>|<payload>)",
+      "weight": 0.8,
+      "tag": "placeholder-content"
+    }
+  ]
+}

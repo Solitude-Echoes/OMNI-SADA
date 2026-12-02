@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "generated_at": "2026-07-13T13:24:30.274915Z",
+  "mode": "apply",
+  "files_changed": 6,
+  "anchors_inserted": 81,
+  "fallback_first_reference_anchors": 48,
+  "exact_heading_anchors": 9,
+  "links_converted": 188,
+  "remaining_pseudo_links": 0,
+  "files": [
+    {
+      "file": "direction-av-evasion-skills.md",
+      "changed": true,
+      "anchors_inserted": 73,
+      "fallback_first_reference_anchors": 0,
+      "exact_heading_anchors": 0,
+      "links_converted": 21,
+      "remaining_pseudo_links": 0,
+      "unresolved_samples": []
+    },
+    {
+      "file": "direction-blockchain.md",
+      "changed": true,
+      "anchors_inserted": 5,
+      "fallback_first_reference_anchors": 0,
+      "exact_heading_anchors": 0,
+      "links_converted": 49,
+      "remaining_pseudo_links": 0,
+      "unresolved_samples": []
+    },
+    {
+      "file": "direction-ctf.md",
+      "changed": true,
+      "anchors_inserted": 0,
+      "fallback_first_reference_anchors": 4,
+      "exact_heading_anchors": 4,
+      "links_converted": 4,
+      "remaining_pseudo_links": 0,
+      "unresolved_samples": []
+    },
+    {
+      "file": "direction-pentest-code-audit-and-ghsa-all.md",
+      "changed": true,
+      "anchors_inserted": 3,
+      "fallback_first_reference_anchors": 36,
+      "exact_heading_anchors": 0,
+      "links_converted": 104,
+      "remaining_pseudo_links": 0,
+      "unresolved_samples": []
+    },
+    {
+      "file": "direction-pentest-penetration-skill-all.md",
+      "changed": true,
+      "anchors_inserted": 0,
+      "fallback_first_reference_anchors": 3,
+      "exact_heading_anchors": 0,
+      "links_converted": 3,
+      "remaining_pseudo_links": 0,
+      "unresolved_samples": []
+    },
+    {
+      "file": "direction-re-assistant.md",
+      "changed": true,
+      "anchors_inserted": 0,
+      "fallback_first_reference_anchors": 5,
+      "exact_heading_anchors": 5,
+      "links_converted": 7,
+      "remaining_pseudo_links": 0,
+      "unresolved_samples": []
+    }
+  ]
+}

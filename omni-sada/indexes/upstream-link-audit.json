@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "generated_at": "2026-07-14T00:47:52.401704Z",
+  "policy": "Missing inherited upstream files are never invented. Clickable broken links are converted to explicit non-link availability notes; merged pseudo-links use local anchors.",
+  "mode": "audit",
+  "missing_before_normalization": 0,
+  "normalized_links": 0,
+  "records": []
+}
