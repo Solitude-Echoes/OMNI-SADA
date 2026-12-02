@@ -1,0 +1,226 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="1150" viewBox="0 0 1180 1150" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8a97a8"/>
+    </marker>
+  </defs>
+
+  <!-- 画布背景 -->
+  <rect x="0" y="0" width="1180" height="1150" fill="#f7f9fc"/>
+
+  <!-- ===== 顶部标题 ===== -->
+  <text x="590" y="54" text-anchor="middle" font-size="30" font-weight="bold" fill="#1a2b4a">OMNI-SADA 全域安全攻防智能体</text>
+  <text x="590" y="84" text-anchor="middle" font-size="14" fill="#5d6b7a">OMNI-SADA 1.01 · OMNI-Domain Security Attack-Defense Agent · 瑾域安全实验室 / Maurice</text>
+
+  <!-- ===== 第一层：四大能力模块 ===== -->
+  <g>
+    <rect x="32" y="110" width="258" height="96" rx="10" fill="#e9f7ef" stroke="#2e9e5b" stroke-width="1.5"/>
+    <text x="161" y="140" text-anchor="middle" font-size="15" font-weight="bold" fill="#1a2b4a">🛡 任务与授权</text>
+    <text x="161" y="164" text-anchor="middle" font-size="11.5" fill="#5d6b7a">目标 · 范围 · 测试账号 · 禁止动作</text>
+    <text x="161" y="184" text-anchor="middle" font-size="11.5" fill="#5d6b7a">使用者自行承诺合法授权</text>
+
+    <rect x="318" y="110" width="258" height="96" rx="10" fill="#eaf3fb" stroke="#1a6fbe" stroke-width="1.5"/>
+    <text x="447" y="140" text-anchor="middle" font-size="15" font-weight="bold" fill="#1a2b4a">📍 智能路由</text>
+    <text x="447" y="164" text-anchor="middle" font-size="11.5" fill="#5d6b7a">SKILL.md 主入口 · 跨客户端统一</text>
+    <text x="447" y="184" text-anchor="middle" font-size="11.5" fill="#5d6b7a">识别目标类型 · 按需加载能力</text>
+
+    <rect x="604" y="110" width="258" height="96" rx="10" fill="#f3edfb" stroke="#7c5cbf" stroke-width="1.5"/>
+    <text x="733" y="140" text-anchor="middle" font-size="15" font-weight="bold" fill="#1a2b4a">🧠 知识与推理</text>
+    <text x="733" y="164" text-anchor="middle" font-size="11.5" fill="#5d6b7a">references/ 70 文件知识库</text>
+    <text x="733" y="184" text-anchor="middle" font-size="11.5" fill="#5d6b7a">可选 Nday 数据包（NVD/KEV/EPSS）</text>
+
+    <rect x="890" y="110" width="258" height="96" rx="10" fill="#fdf1e3" stroke="#d9822b" stroke-width="1.5"/>
+    <text x="1019" y="140" text-anchor="middle" font-size="15" font-weight="bold" fill="#1a2b4a">🔧 工具与执行</text>
+    <text x="1019" y="164" text-anchor="middle" font-size="11.5" fill="#5d6b7a">代码 · CLI · API · 浏览器</text>
+    <text x="1019" y="184" text-anchor="middle" font-size="11.5" fill="#5d6b7a">工具缺失时等价降级，不伪造执行</text>
+  </g>
+
+  <!-- 四模块向下汇入引擎 -->
+  <g stroke="#8a97a8" stroke-width="1.6">
+    <line x1="161" y1="206" x2="161" y2="230" marker-end="url(#arr)"/>
+    <line x1="447" y1="206" x2="447" y2="230" marker-end="url(#arr)"/>
+    <line x1="733" y1="206" x2="733" y2="230" marker-end="url(#arr)"/>
+    <line x1="1019" y1="206" x2="1019" y2="230" marker-end="url(#arr)"/>
+  </g>
+
+  <!-- ===== 第二层：核心运行引擎 ===== -->
+  <rect x="30" y="234" width="1120" height="446" rx="14" fill="#ffffff" stroke="#1a6fbe" stroke-width="2"/>
+  <text x="590" y="270" text-anchor="middle" font-size="19" font-weight="bold" fill="#1a2b4a">OMNI-SADA 核心运行引擎</text>
+
+  <!-- 场景入口行 -->
+  <g>
+    <rect x="46" y="292" width="200" height="52" rx="8" fill="#e9f7ef" stroke="#2e9e5b" stroke-width="1.3"/>
+    <text x="146" y="314" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#1a2b4a">🌐 Web / API 渗透</text>
+    <text x="146" y="334" text-anchor="middle" font-size="10.5" fill="#5d6b7a">23 大类漏洞覆盖</text>
+
+    <rect x="268" y="292" width="200" height="52" rx="8" fill="#eaf3fb" stroke="#1a6fbe" stroke-width="1.3"/>
+    <text x="368" y="314" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#1a2b4a">💬 微信小程序审计</text>
+    <text x="368" y="334" text-anchor="middle" font-size="10.5" fill="#5d6b7a">主/分包 · 云开发 · 支付</text>
+
+    <rect x="490" y="292" width="200" height="52" rx="8" fill="#f3edfb" stroke="#7c5cbf" stroke-width="1.3"/>
+    <text x="590" y="314" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#1a2b4a">&lt;/&gt; 源码白盒审计</text>
+    <text x="590" y="334" text-anchor="middle" font-size="10.5" fill="#5d6b7a">九语言 Source→Sink</text>
+
+    <rect x="712" y="292" width="200" height="52" rx="8" fill="#fdf1e3" stroke="#d9822b" stroke-width="1.3"/>
+    <text x="812" y="314" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#1a2b4a">🏆 SRC / 漏洞赏金</text>
+    <text x="812" y="334" text-anchor="middle" font-size="10.5" fill="#5d6b7a">资产发现 · 平台政策快照</text>
+
+    <rect x="934" y="292" width="200" height="52" rx="8" fill="#e6f7f9" stroke="#13a5b8" stroke-width="1.3"/>
+    <text x="1034" y="314" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#1a2b4a">⇄ 18 个扩展方向</text>
+    <text x="1034" y="334" text-anchor="middle" font-size="10.5" fill="#5d6b7a">云 · 内网/AD · AI/LLM · CTF …</text>
+  </g>
+
+  <!-- 入口 → 五轮 -->
+  <g stroke="#8a97a8" stroke-width="1.4">
+    <line x1="146" y1="344" x2="146" y2="374" marker-end="url(#arr)"/>
+    <line x1="368" y1="344" x2="368" y2="374" marker-end="url(#arr)"/>
+    <line x1="590" y1="344" x2="590" y2="374" marker-end="url(#arr)"/>
+    <line x1="812" y1="344" x2="812" y2="374" marker-end="url(#arr)"/>
+    <line x1="1034" y1="344" x2="1034" y2="374" marker-end="url(#arr)"/>
+  </g>
+
+  <!-- 五轮流程行 -->
+  <g>
+    <rect x="50" y="378" width="192" height="52" rx="8" fill="#e9f7ef" stroke="#2e9e5b" stroke-width="1.3"/>
+    <text x="146" y="400" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#1a2b4a">🎯 R1 广度覆盖</text>
+    <text x="146" y="420" text-anchor="middle" font-size="10.5" fill="#5d6b7a">建立基线 · 攻击面清点</text>
+
+    <rect x="272" y="378" width="192" height="52" rx="8" fill="#eaf3fb" stroke="#1a6fbe" stroke-width="1.3"/>
+    <text x="368" y="400" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#1a2b4a">R2 深度利用</text>
+    <text x="368" y="420" text-anchor="middle" font-size="10.5" fill="#5d6b7a">漏洞链组合可行性验证</text>
+
+    <rect x="494" y="378" width="192" height="52" rx="8" fill="#f3edfb" stroke="#7c5cbf" stroke-width="1.3"/>
+    <text x="590" y="400" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#1a2b4a">R3 方向拓展</text>
+    <text x="590" y="420" text-anchor="middle" font-size="10.5" fill="#5d6b7a">扩大攻击面 · 补测类型</text>
+
+    <rect x="716" y="378" width="192" height="52" rx="8" fill="#fdf1e3" stroke="#d9822b" stroke-width="1.3"/>
+    <text x="812" y="400" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#1a2b4a">🔍 R4 极限挖掘</text>
+    <text x="812" y="420" text-anchor="middle" font-size="10.5" fill="#5d6b7a">逻辑漏洞 · 状态机 · 越权</text>
+
+    <rect x="938" y="378" width="192" height="52" rx="8" fill="#fdeceb" stroke="#c0392b" stroke-width="1.3"/>
+    <text x="1034" y="400" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#1a2b4a">🛡 R5 最终确认</text>
+    <text x="1034" y="420" text-anchor="middle" font-size="10.5" fill="#5d6b7a">复验关键项 · 四态定稿</text>
+
+    <g stroke="#8a97a8" stroke-width="1.6">
+      <line x1="242" y1="404" x2="266" y2="404" marker-end="url(#arr)"/>
+      <line x1="464" y1="404" x2="488" y2="404" marker-end="url(#arr)"/>
+      <line x1="686" y1="404" x2="710" y2="404" marker-end="url(#arr)"/>
+      <line x1="908" y1="404" x2="932" y2="404" marker-end="url(#arr)"/>
+    </g>
+  </g>
+
+  <!-- D 闭环行 -->
+  <rect x="215" y="456" width="750" height="40" rx="20" fill="#f4f6fa" stroke="#8a97a8" stroke-width="1.2" stroke-dasharray="6 4"/>
+  <text x="590" y="481" text-anchor="middle" font-size="12.5" fill="#3d4a5a">D0 完整五轮 → 候选价值判断 → D1–D3 候选驱动增量追测（增量 R1Δ–R5Δ）→ 收敛交付</text>
+  <path d="M 215,476 L 88,476 Q 66,476 66,458 L 66,436" fill="none" stroke="#8a97a8" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#arr)"/>
+
+  <!-- 五轮 → 交付物 -->
+  <g stroke="#8a97a8" stroke-width="1.4">
+    <line x1="146" y1="500" x2="146" y2="528" marker-end="url(#arr)"/>
+    <line x1="368" y1="500" x2="368" y2="528" marker-end="url(#arr)"/>
+    <line x1="590" y1="500" x2="590" y2="528" marker-end="url(#arr)"/>
+    <line x1="812" y1="500" x2="812" y2="528" marker-end="url(#arr)"/>
+    <line x1="1034" y1="500" x2="1034" y2="528" marker-end="url(#arr)"/>
+  </g>
+
+  <!-- 交付物行 -->
+  <g>
+    <rect x="46" y="532" width="200" height="52" rx="8" fill="#e9f7ef" stroke="#2e9e5b" stroke-width="1.3"/>
+    <text x="146" y="554" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#1a2b4a">📁 zc1 范围 / 侦察</text>
+    <text x="146" y="574" text-anchor="middle" font-size="10.5" fill="#5d6b7a">target_info · JS · 敏感文件</text>
+
+    <rect x="268" y="532" width="200" height="52" rx="8" fill="#eaf3fb" stroke="#1a6fbe" stroke-width="1.3"/>
+    <text x="368" y="554" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#1a2b4a">📁 zc2 深测 / 审计</text>
+    <text x="368" y="574" text-anchor="middle" font-size="10.5" fill="#5d6b7a">真实请求响应包 · payload</text>
+
+    <rect x="490" y="532" width="200" height="52" rx="8" fill="#f3edfb" stroke="#7c5cbf" stroke-width="1.3"/>
+    <text x="590" y="554" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#1a2b4a">📁 zc3 复核 / 证据</text>
+    <text x="590" y="574" text-anchor="middle" font-size="10.5" fill="#5d6b7a">确认 · 误报 · 待验证池 · 台账</text>
+
+    <rect x="712" y="532" width="200" height="52" rx="8" fill="#fdf1e3" stroke="#d9822b" stroke-width="1.3"/>
+    <text x="812" y="554" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#1a2b4a">📁 zc4 HTML / 提交</text>
+    <text x="812" y="574" text-anchor="middle" font-size="10.5" fill="#5d6b7a">自包含报告 · SRC 提交材料</text>
+
+    <rect x="934" y="532" width="200" height="52" rx="8" fill="#fdeceb" stroke="#c0392b" stroke-width="1.3"/>
+    <text x="1034" y="554" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#1a2b4a">📁 zc5 复测 / 脚本</text>
+    <text x="1034" y="574" text-anchor="middle" font-size="10.5" fill="#5d6b7a">只读验证 · 批量复测入口</text>
+  </g>
+  <text x="590" y="622" text-anchor="middle" font-size="12" fill="#5d6b7a">每轮（R1–R5 / D1–D3）同步更新 zc1–zc5 全部交付物 · 无确认漏洞也执行 R5 并如实交付零状态</text>
+  <text x="590" y="654" text-anchor="middle" font-size="12" fill="#8a97a8">四态发现纪律：CONFIRMED（已确认）/ SUPPORTED（高风险线索）/ PENDING（待验证）/ REJECTED（误报反证）</text>
+
+  <!-- ===== 第三层：三栏信息区 ===== -->
+  <g>
+    <!-- 栏1：四类主入口 -->
+    <rect x="30" y="700" width="356" height="308" rx="10" fill="#ffffff" stroke="#d9dee6" stroke-width="1.2"/>
+    <rect x="30" y="700" width="356" height="40" rx="10" fill="#2e9e5b"/>
+    <rect x="30" y="722" width="356" height="18" fill="#2e9e5b"/>
+    <text x="208" y="726" text-anchor="middle" font-size="15" font-weight="bold" fill="#ffffff">四类正式入口（完整版提示词）</text>
+    <g>
+      <rect x="44" y="754" width="328" height="52" rx="7" fill="#f4faf6" stroke="#bfe0cd" stroke-width="1"/>
+      <text x="58" y="776" font-size="12.5" font-weight="bold" fill="#1a2b4a">🌐 OMNI-SADA提示词模板.txt</text>
+      <text x="58" y="795" font-size="10.5" fill="#5d6b7a">Web/API 渗透测试 · 23 大类 · 软404基线</text>
+      <rect x="44" y="816" width="328" height="52" rx="7" fill="#f4faf6" stroke="#bfe0cd" stroke-width="1"/>
+      <text x="58" y="838" font-size="12.5" font-weight="bold" fill="#1a2b4a">💬 OMNI-SADA-WXMP-提示词模板.txt</text>
+      <text x="58" y="857" font-size="10.5" fill="#5d6b7a">小程序审计 · 云开发 · 支付与服务端对照</text>
+      <rect x="44" y="878" width="328" height="52" rx="7" fill="#f4faf6" stroke="#bfe0cd" stroke-width="1"/>
+      <text x="58" y="900" font-size="12.5" font-weight="bold" fill="#1a2b4a">&lt;/&gt; OMNI-SADA-CR-提示词模板.txt</text>
+      <text x="58" y="919" font-size="10.5" fill="#5d6b7a">九语言白盒 · Source→Sink · 运行反证</text>
+      <rect x="44" y="940" width="328" height="52" rx="7" fill="#f4faf6" stroke="#bfe0cd" stroke-width="1"/>
+      <text x="58" y="962" font-size="12.5" font-weight="bold" fill="#1a2b4a">🏆 OMNI-SADA-SRC-提示词模板.txt</text>
+      <text x="58" y="981" font-size="10.5" fill="#5d6b7a">SRC/赏金 · 资产发现 · 53 文件交付契约</text>
+    </g>
+
+    <!-- 栏2：扩展能力域 -->
+    <rect x="412" y="700" width="356" height="308" rx="10" fill="#ffffff" stroke="#d9dee6" stroke-width="1.2"/>
+    <rect x="412" y="700" width="356" height="40" rx="10" fill="#1a6fbe"/>
+    <rect x="412" y="722" width="356" height="18" fill="#1a6fbe"/>
+    <text x="590" y="726" text-anchor="middle" font-size="15" font-weight="bold" fill="#ffffff">18 个扩展能力方向（部分）</text>
+    <g>
+      <rect x="428" y="758" width="158" height="34" rx="17" fill="#eaf3fb" stroke="#1a6fbe" stroke-width="1"/>
+      <text x="507" y="780" text-anchor="middle" font-size="12" fill="#1a2b4a">移动安全</text>
+      <rect x="598" y="758" width="158" height="34" rx="17" fill="#eaf3fb" stroke="#1a6fbe" stroke-width="1"/>
+      <text x="677" y="780" text-anchor="middle" font-size="12" fill="#1a2b4a">云 / 容器</text>
+      <rect x="428" y="802" width="158" height="34" rx="17" fill="#eaf3fb" stroke="#1a6fbe" stroke-width="1"/>
+      <text x="507" y="824" text-anchor="middle" font-size="12" fill="#1a2b4a">内网 / AD / 红队</text>
+      <rect x="598" y="802" width="158" height="34" rx="17" fill="#eaf3fb" stroke="#1a6fbe" stroke-width="1"/>
+      <text x="677" y="824" text-anchor="middle" font-size="12" fill="#1a2b4a">逆向工程</text>
+      <rect x="428" y="846" width="158" height="34" rx="17" fill="#eaf3fb" stroke="#1a6fbe" stroke-width="1"/>
+      <text x="507" y="868" text-anchor="middle" font-size="12" fill="#1a2b4a">密码学</text>
+      <rect x="598" y="846" width="158" height="34" rx="17" fill="#eaf3fb" stroke="#1a6fbe" stroke-width="1"/>
+      <text x="677" y="868" text-anchor="middle" font-size="12" fill="#1a2b4a">AI / LLM 安全</text>
+      <rect x="428" y="890" width="158" height="34" rx="17" fill="#eaf3fb" stroke="#1a6fbe" stroke-width="1"/>
+      <text x="507" y="912" text-anchor="middle" font-size="12" fill="#1a2b4a">IoT / OT / ICS</text>
+      <rect x="598" y="890" width="158" height="34" rx="17" fill="#eaf3fb" stroke="#1a6fbe" stroke-width="1"/>
+      <text x="677" y="912" text-anchor="middle" font-size="12" fill="#1a2b4a">CTF</text>
+      <rect x="428" y="934" width="158" height="34" rx="17" fill="#eaf3fb" stroke="#1a6fbe" stroke-width="1"/>
+      <text x="507" y="956" text-anchor="middle" font-size="12" fill="#1a2b4a">DFIR / 蓝队</text>
+      <rect x="598" y="934" width="158" height="34" rx="17" fill="#eaf3fb" stroke="#1a6fbe" stroke-width="1"/>
+      <text x="677" y="956" text-anchor="middle" font-size="12" fill="#1a2b4a">合规 / DevSecOps</text>
+      <text x="590" y="992" text-anchor="middle" font-size="10.5" fill="#8a97a8">另有取证 · 二进制 · 区块链/DeFi · JS 逆向 · 免杀研究 · 威胁情报等</text>
+    </g>
+
+    <!-- 栏3：证据与交付 -->
+    <rect x="794" y="700" width="356" height="308" rx="10" fill="#ffffff" stroke="#d9dee6" stroke-width="1.2"/>
+    <rect x="794" y="700" width="356" height="40" rx="10" fill="#d9822b"/>
+    <rect x="794" y="722" width="356" height="18" fill="#d9822b"/>
+    <text x="972" y="726" text-anchor="middle" font-size="15" font-weight="bold" fill="#ffffff">证据与交付</text>
+    <g>
+      <rect x="808" y="754" width="328" height="52" rx="7" fill="#fdf6ec" stroke="#eed9bd" stroke-width="1"/>
+      <text x="822" y="776" font-size="12.5" font-weight="bold" fill="#1a2b4a">✔ 四态发现纪律</text>
+      <text x="822" y="795" font-size="10.5" fill="#5d6b7a">已确认 / 高风险线索 / 待验证 / 误报</text>
+      <rect x="808" y="816" width="328" height="52" rx="7" fill="#fdf6ec" stroke="#eed9bd" stroke-width="1"/>
+      <text x="822" y="838" font-size="12.5" font-weight="bold" fill="#1a2b4a">📄 真实完整证据</text>
+      <text x="822" y="857" font-size="10.5" fill="#5d6b7a">请求响应包 · 文件行号 · 调用链</text>
+      <rect x="808" y="878" width="328" height="52" rx="7" fill="#fdf6ec" stroke="#eed9bd" stroke-width="1"/>
+      <text x="822" y="900" font-size="12.5" font-weight="bold" fill="#1a2b4a">📦 结构化交付</text>
+      <text x="822" y="919" font-size="10.5" fill="#5d6b7a">自包含 HTML 报告 · 安全复测脚本</text>
+      <rect x="808" y="940" width="328" height="52" rx="7" fill="#fdf6ec" stroke="#eed9bd" stroke-width="1"/>
+      <text x="822" y="962" font-size="12.5" font-weight="bold" fill="#1a2b4a">🔄 自演进质量闭环</text>
+      <text x="822" y="981" font-size="10.5" fill="#5d6b7a">SL-0 纠偏 · R5 复盘 · 跨任务晋升门</text>
+    </g>
+  </g>
+
+  <!-- ===== 底部原则横条 ===== -->
+  <rect x="30" y="1040" width="1120" height="56" rx="10" fill="#1a2b4a"/>
+  <text x="590" y="1074" text-anchor="middle" font-size="14" fill="#ffffff">🛡 授权范围优先　　🔒 只读最小影响　　⚖ 真实证据　　🧠 反幻觉验证　　🔄 Nday 缺包自动回退　　🎓 任务内自主学习</text>
+</svg>

@@ -6,7 +6,17 @@
 > 作者：Maurice  
 > 当前版本：1.01
 
-OMNI-SADA 是一套面向授权安全测试的全域安全攻防智能体，采用“SKILL.md 主入口路由 + 四份外置完整版提示词 + 70 文件按需加载知识库 + 可选 Nday 情报数据包”的四层解耦架构——四份提示词分别覆盖 Web/API 渗透测试、微信小程序审计、SRC 漏洞赏金与九语言源码白盒审计四大正式入口，并将真实乙方安全服务循环（侦察→深测→复核→报告→复测）固化为 zc1-zc5 五阶段 × R1-R5 五轮递进（广度→深度→拓展→极限→定稿）× D0 及自动 D1-D3 候选驱动追测的可执行合同。其核心创新在于：①证据化反幻觉体系——四态发现纪律（CONFIRMED/SUPPORTED/PENDING/REJECTED）、`SRC_SCORE >= 7` 报告硬门与零状态交付契约相互咬合，“指纹→NVD/CISA KEV/EPSS 核验→无害验证”强制流水杜绝扫描器命中即报洞与虚构 CVE，无确认漏洞时如实交付补证路径，绝不静默丢弃；②工程化合规治理——EXACT_URL 等 7 种范围模式硬门禁止自动扩大，只读、最小影响、验证存在性即止的请求礼仪与生产口令测试门把攻防自主性约束在授权边界内，全部安全硬门不得移除或绕过；③自演进质量闭环——SL-0 任务内纠偏 → R5 复盘 → 跨任务晋升门的三级学习机制，配合 53 文件 SRC 交付契约、行为评测器与索引/镜像一致性校验链，让每一次实战修复都沉淀为可复用规范。兼容 Agent Skills 开放格式，可在 OpenCode、Claude Code、Codex、TRAE 等客户端直接安装使用。
+OMNI-SADA 是一套面向授权安全测试的全域安全攻防智能体，采用“SKILL.md 主入口路由 + 四份外置完整版提示词 + 70 文件按需加载知识库 + 可选 Nday 情报数据包”的四层解耦架构——四份提示词分别覆盖 Web/API 渗透测试、微信小程序审计、SRC 漏洞赏金与九语言源码白盒审计四大正式入口，并将真实乙方安全服务循环（侦察→深测→复核→报告→复测）固化为 zc1-zc5 五阶段 × R1-R5 五轮递进（广度→深度→拓展→极限→定稿）× D0 及自动 D1-D3 候选驱动追测的可执行合同。
+
+**其核心创新在于：**
+
+- **① 证据化反幻觉体系**——四态发现纪律（CONFIRMED/SUPPORTED/PENDING/REJECTED）、`SRC_SCORE >= 7` 报告硬门与零状态交付契约相互咬合，“指纹→NVD/CISA KEV/EPSS 核验→无害验证”强制流水杜绝扫描器命中即报洞与虚构 CVE，无确认漏洞时如实交付补证路径，绝不静默丢弃；
+- **② 工程化合规治理**——EXACT_URL 等 7 种范围模式硬门禁止自动扩大，只读、最小影响、验证存在性即止的请求礼仪与生产口令测试门把攻防自主性约束在授权边界内，全部安全硬门不得移除或绕过；
+- **③ 自演进质量闭环**——SL-0 任务内纠偏 → R5 复盘 → 跨任务晋升门的三级学习机制，配合 53 文件 SRC 交付契约、行为评测器与索引/镜像一致性校验链，让每一次实战修复都沉淀为可复用规范。
+
+兼容 Agent Skills 开放格式，可在 **ZCode**、OpenCode、Claude Code、Codex、TRAE 等客户端直接安装使用。
+
+![OMNI-SADA 全域安全攻防智能体架构总览](docs/omni-sada-architecture.svg)
 
 ## 核心能力
 
@@ -33,6 +43,8 @@ OMNI-SADA/
 ├── README.md                     ← 本说明指南
 ├── LICENSE                       ← MIT 许可证
 ├── NOTICE.md                     ← 上游知识来源与致谢
+├── docs/
+│   └── omni-sada-architecture.svg ← 架构总览图
 ├── OMNI-SADA提示词模板.txt         ← Web/API 完整版提示词
 ├── OMNI-SADA-WXMP-提示词模板.txt   ← 微信小程序完整版提示词
 ├── OMNI-SADA-CR-提示词模板.txt     ← 源码白盒完整版提示词
@@ -52,6 +64,7 @@ OMNI-SADA/
 
 | 客户端 | 项目级位置 | 用户级位置 |
 |---|---|---|
+| **ZCode** | `.zcode/skills/omni-sada/` 或 `.agents/skills/omni-sada/` | `~/.zcode/skills/omni-sada/` 或 `~/.agents/skills/omni-sada/` |
 | Agent Skills 通用 | `.agents/skills/omni-sada/` | `~/.agents/skills/omni-sada/` |
 | Codex | `.agents/skills/omni-sada/` | `~/.agents/skills/omni-sada/` |
 | OpenCode | `.agents/skills/omni-sada/` 或 `.opencode/skills/omni-sada/` | `~/.config/opencode/skills/omni-sada/` |
@@ -63,26 +76,47 @@ OMNI-SADA/
 
 ## 快速开始
 
-1. 复制 `omni-sada/` 到你的 skills 目录，重启客户端。
-2. 运行验证（在 `omni-sada/` 目录）：
+1. **安装**：复制完整 `omni-sada/` 目录到上表对应位置（**不要只复制 `SKILL.md`**，否则 references 与验证脚本不可用），重启客户端或新建会话。
+2. **验证安装**（在 `omni-sada/` 目录运行，期望 `warnings=0 errors=0`）：
 
 ```bash
 python -B scripts/validate_skill.py .
 ```
 
-3. 复制一份对应入口的完整版提示词，把其中的 `{你的组织/团队名称}` 与 `{出具单位}` 替换为你自己的组织名称，填入目标与授权范围，发给 Agent；或直接对已能发现 skill 的客户端说"使用 omni-sada 对 <目标> 做安全评估"。
-4. Agent 将按 zc1–zc5 五阶段（范围/侦察 → 深测 → 复核反证 → HTML 报告 → 复测脚本）× 五轮递进执行，并在任务根目录输出 `zc-{目标}/` 结构化交付。
+3. **选择入口提示词**：按目标类型复制对应完整版——Web/API → `OMNI-SADA提示词模板.txt`、微信小程序 → `OMNI-SADA-WXMP-提示词模板.txt`、SRC/赏金 → `OMNI-SADA-SRC-提示词模板.txt`、源码白盒 → `OMNI-SADA-CR-提示词模板.txt`。
+4. **替换执行方占位符**：把提示词中的 `{你的组织/团队名称}` 与 `{出具单位}` 替换为你自己的组织名称；SRC 版按需把 FOFA/Hunter 的 `XXXX-XXXX-XXXX-XXXX` 占位符替换为你自己的 API Key（不配置则如实记录覆盖限制，不伪造结果）。
+5. **提交目标**：把提示词全文粘贴给 Agent，写明测试目标（URL / 小程序目录 / 源码目录 / 资产范围）、授权范围（scope_mode）与特殊约束（只读、请求预算、时限等）；对已能自动发现 skill 的客户端，直接说“使用 omni-sada 对 <目标> 做安全评估”也可以。
+6. **执行与追测**：Agent 按 zc1–zc5 五阶段（范围/侦察 → 深测 → 复核反证 → HTML 报告 → 复测脚本）× 五轮递进执行；五轮（D0）完成后如存在高价值候选，会自动执行最多 D1-D3 候选驱动增量追测，每轮同步更新全部交付物。
+7. **查看交付**：先看 `zc4/vuln_report.html`（自包含 HTML 报告：漏洞统计、完整证据包、加固建议）；再用 `zc3/confirmed_vulns.md`、`false_positives.md`、`pending_risk_pool.md`、`hardening_notes.md` 复核四态结论；需要复测时直接运行 `zc5/zc5_batch_verify.py`（只读验证；零确认漏洞场景复测的是防护基线断言）。
 
 ## 输出结构
 
-每个目标一个根目录（`zc-{标识}/`、`zc-mp-{AppID}/`、`zc-audit-{项目}/`、`zc-src-{域名}/` 等），内部固定为精确的 `zc1/`–`zc5/` 五个阶段目录；SRC 任务遵循 53 文件交付契约（唯一机器来源 `scripts/run_behavior_eval.py` 的 `SRC_REQUIRED_FILES`，可用 `scripts/init_delivery.py` 生成零状态骨架）。
+每个目标一个根目录：`zc-{域名或标识}/`（Web/API）、`zc-mp-{AppID}/`（微信小程序）、`zc-audit-{项目}/`（源码白盒）、`zc-src-{域名}/`（SRC/赏金）、`zc-app-{包名}/`（移动 App）、`zc-{能力域}-{标识}/`（扩展目标）。根目录内部固定为精确的 `zc1/`–`zc5/` 五个阶段目录（禁止改名）：
+
+| 阶段 | 职责 | 关键交付物 |
+|---|---|---|
+| `zc1/` | 范围、侦察与攻击面建模 | `target_info.md`、`js_analysis.md`、`sensitive_files.md`、`api_interfaces.md`、`info_leakage.md` 等 |
+| `zc2/` | 动态测试 / 源码数据流审计 | `vuln_testing.md`、`requests_responses.md`（真实完整请求响应包）、`payloads.md` 等 |
+| `zc3/` | 复核反证与四态定稿 | `confirmed_vulns.md`、`false_positives.md`、`pending_risk_pool.md`、`hardening_notes.md`、执行回执与轮次台账等 |
+| `zc4/` | 报告 | `vuln_report.html`（单文件自包含、内嵌 CSS）；SRC 任务另含平台提交材料 |
+| `zc5/` | 非破坏性复测脚本 | `zc5_vuln_*.py`、`zc5_batch_verify.py`、`requirements.txt`、`README.md` |
+
+SRC 任务遵循 53 文件交付契约（唯一机器来源 `scripts/run_behavior_eval.py` 的 `SRC_REQUIRED_FILES`），可先运行 `python -B scripts/init_delivery.py <输出根目录> --target "<目标>" --scope-mode <范围模式> --authorized-asset "<授权资产>"` 生成零状态骨架，再由真实动作与证据填充。
 
 ## 可选 Nday 数据包
 
-大规模 NVD/CISA KEV/EPSS、指纹与候选模板**不在本仓库内**。两种使用方式：
+大规模官方漏洞数据（NVD CVE / CISA KEV / FIRST EPSS）、指纹规则与候选模板**不在本仓库内**，放在 Skill 同级的 `omni-sada-nday-pack/`。两种使用方式：
 
-- **基础发行（本仓库）**：直接可用，Nday 任务自动回退 `direction-nday-index.md` 等内置 reference，五轮流程完整不受影响。
-- **自行构建数据包**：使用 `omni-sada/scripts/` 中的 `sync_official_vuln_data.py`、`build_nday_pack.py` 等脚本从官方来源构建 `omni-sada-nday-pack/`（放在 Skill 同级），并遵守各官方来源的使用条款。
+- **基础发行（本仓库）**：直接可用。Nday 任务自动回退 `direction-nday-index.md` 等内置 reference，五轮流程完整不受影响；数据包缺失、不可读或损坏不是错误，不得中断任务。
+- **自行构建数据包**：在 `omni-sada/scripts/` 中使用以下命令从官方来源构建并同步，并遵守各官方来源的使用条款：
+
+```bash
+python -B scripts/sync_official_vuln_data.py                             # 同步官方 NVD / CISA KEV / EPSS 数据
+python -B scripts/build_nday_pack.py --official-only                     # 仅用官方数据构建数据包
+python -B scripts/sync_nday_incremental.py --since 2026-07-01T00:00:00Z # 增量同步
+python -B scripts/search_nday_pack.py "产品名 版本" --limit 5             # 指纹 / CVE / 模板检索
+python -B scripts/validate_nday_pack.py                                  # 数据包完整性校验
+```
 
 ## 验证与维护
 
@@ -96,7 +130,9 @@ python -B scripts/build_reference_index.py --check
 python -B scripts/audit_reference_sections.py --check
 ```
 
-行为评测与 53 文件 SRC 交付契约：`python -B scripts/run_behavior_eval.py delivery "zc-src-目标标识" --profile src`（加 `--behavior-eval` 开启行为评测模式）。任何 reference 修改后必须重建索引。
+知识库检索示例：`python -B scripts/search_knowledge.py "微信小程序 云开发 未授权" --limit 12`。
+
+行为评测与 53 文件 SRC 交付契约：`python -B scripts/run_behavior_eval.py delivery "zc-src-目标标识" --profile src`（加 `--behavior-eval` 开启行为评测模式，校验逐轮真实动作、独立非零证据与回执/台账一致性）。任何 reference 修改后必须重建索引。
 
 ## 许可证与致谢
 
